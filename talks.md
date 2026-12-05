@@ -8,7 +8,7 @@ I believe talks are an important way to communicate theoretical research. As AI 
 
 I therefore strive to make my talks as clear, visual, and accessible as possible, and to connect technical ideas to broader questions. My hope is that everyone in the audience, regardless of their familiarity with the topic, leaves with some new insight or perspective, however small.
 
-Here are some of my recent and upcoming talks:
+Below are some of my recent and upcoming talks. I'm happy to speak at seminars and reading groups, so <span class="hl">please reach out to me if you'd like me to talk about any of my works</span>.
 
 <ol class="talks">
 <li>
@@ -16,7 +16,7 @@ Here are some of my recent and upcoming talks:
 <ul class="venues">
 <li><span class="upcoming">Upcoming:</span> Machine Learning Theory Seminar, University of Cambridge, Feb&nbsp;2027</li>
 <li><span class="upcoming">Upcoming:</span> IMS International Conference on Statistics and Data Science, Croatia, Dec&nbsp;2026</li>
-<li><span class="upcoming">Upcoming:</span> Computational Statistics and Machine Learning Reading Group, Imperial College London, Dec&nbsp;2026</li>
+<li>Computational Statistics and Machine Learning Reading Group, Imperial College London, Dec&nbsp;2026</li>
 <li>Department of Statistics, University of Oxford, Nov&nbsp;2026</li>
 <li>Statistics Seminar, University of Bristol, Oct&nbsp;2026 <a class="tag" href="Early_stopped_GD_45mins_10QA.pdf">slides</a></li>
 </ul>

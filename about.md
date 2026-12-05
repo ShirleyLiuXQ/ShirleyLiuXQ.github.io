@@ -12,4 +12,4 @@ I grew up in China, where my family moved between districts, cities, and provinc
 
 In every piece of work, I try to be precise about what a result establishes and equally clear about its limitations. I've also come to realise that clear thinking and clear communication reinforce each other, and I find this one of the most rewarding parts of research.  As a result,  I  put a lot of care into writing and structuring my papers and talks.
 
-<span class="hl">If anything in my work is unclear, please reach out to me.</span> I'm always happy to discuss further, and questions often help me find better ways to think about things or explain things. Thank you for visiting my website :)
+<span class="hl">If anything in my work is unclear, please reach out to me.</span> I'm always happy to discuss further, and questions often help me find better ways to think about things or explain things. <span class="hl">If you share similar research interests and would like to work together, I'd love to hear from you too.</span> Thank you for visiting my website!

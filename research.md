@@ -4,9 +4,9 @@ title: Research
 ---
 # Research
 
-Empirical advances in machine learning continue to outpace our theoretical understanding, leaving open fundamental questions about when, why, and how modern learning systems work. My research aims to develop <span class="kw">statistical and information-theoretic foundations</span> that help answer these questions and guide the design of more efficient and reliable learning systems.
+Empirical advances in machine learning continue to outpace our theoretical understanding, leaving open fundamental questions about when, why, and how modern machine learning systems work. My research aims to develop <span class="kw">statistical and information-theoretic foundations</span> that help answer these questions and guide the design of more efficient and reliable systems for <span class="kw">learning and inference</span>.
 
-An important consideration in pursuing this goal is learning from <span class="kw">heterogeneous data</span>. Real-world data often varies across time, latent groups, and problem instances, challenging the stationarity and homogeneity assumptions underlying much of classical learning theory.
+An important consideration in pursuing this goal is that <span class="kw">data  is often  heterogeneous</span> in practice. They vary across time, latent groups, and problem instances, challenging the stationarity and homogeneity assumptions underlying much of classical learning theory.
 
 With these questions and challenges in mind,  my recent and ongoing work draws on ideas from statistics, optimisation, and information theory to explore three interconnected research directions:
 
@@ -20,7 +20,7 @@ Studying canonical models such as linear classifiers and two-layer neural networ
 
 </div>
 <ul class="refs">
-<li><a href="https://arxiv.org/abs/2608.06250">Minimax Optimal Early-Stopped Gradient Descent for Gaussian Mixture Classification</a>, NeurIPS 2026 <a class="tag" href="Early_stopped_GD_45mins_10QA.pdf">slides</a></li>
+<li><a href="https://arxiv.org/abs/2608.06250">Minimax Optimal Early-Stopped Gradient Descent for Gaussian Mixture Classification</a>, NeurIPS 2026 <a class="tag" href="Early_stopped_GD_45mins_10QA.pdf">slides</a> <a class="tag" href="early_stopping_poster_neurips.pdf">poster</a></li>
 <li><a href="https://arxiv.org/abs/2611.30798">Precise Asymptotics of Non-Convex M-Estimators</a>, preprint, 2026</li>
 </ul>
 </details>
@@ -75,7 +75,7 @@ Much of my research is guided by a way of thinking rooted in information theory,
 
 <ol class="pubs">
 <li><a class="pub-title" href="https://arxiv.org/abs/2611.30798">Precise Asymptotics of Non-Convex M-Estimators</a><span class="pub-meta"><b>S.X. Liu</b>, T. Adhikari, P. Pandit. Preprint, 2026.</span></li>
-<li><a class="pub-title" href="https://arxiv.org/abs/2608.06250">Minimax Optimal Early-Stopped Gradient Descent for Gaussian Mixture Classification</a><span class="pub-meta">A. Buna, <b>S.X. Liu</b>, P. Rebeschini. NeurIPS 2026. <a class="tag" href="talk_on_early_stopped_GD(10mins).pdf">slides</a></span></li>
+<li><a class="pub-title" href="https://arxiv.org/abs/2608.06250">Minimax Optimal Early-Stopped Gradient Descent for Gaussian Mixture Classification</a><span class="pub-meta">A. Buna, <b>S.X. Liu</b>, P. Rebeschini. NeurIPS 2026. <a class="tag" href="Early_stopped_GD_45mins_10QA.pdf">slides</a> <a class="tag" href="early_stopping_poster_neurips.pdf">poster</a></span></li>
 <li><a class="pub-title" href="https://arxiv.org/abs/2610.39709">Bayes-Consistent Losses for Adaptive Inference in Classification</a><span class="pub-meta"><b>S.X. Liu</b>*, F. Regol*, A. Valkanas*, P. Rebeschini, M. Coates. Preprint, 2026.</span></li>
 <li><a class="pub-title" href="https://www.nature.com/articles/s41586-025-10042-w">Laser Writing in Glass for Dense, Fast and Efficient Archival Data Storage</a><span class="pub-meta">J. Allison†, P. Anderson†, …, <b>X. Liu</b>†, … <i>Nature</i>, 2026.</span></li>
 <li><a class="pub-title" href="https://proceedings.neurips.cc/paper_files/paper/2025/file/5eaa54503005d9125ad6aa3044e912d8-Paper-Conference.pdf">Non-stationary Bandit Convex Optimization: A Comprehensive Study</a><span class="pub-meta"><b>X. Liu</b>, D. Baudry, J. Zimmert, P. Rebeschini, A. Akhavan. NeurIPS 2025. <a class="tag" href="CDT_bandits_talk(20mins).pdf">slides</a> <a class="tag" href="neurips_poster_bandits.pdf">poster</a></span></li>
