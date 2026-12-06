@@ -20,7 +20,7 @@ Studying canonical models such as linear classifiers and two-layer neural networ
 
 </div>
 <ul class="refs">
-<li><a href="https://arxiv.org/abs/2608.06250">Minimax Optimal Early-Stopped Gradient Descent for Gaussian Mixture Classification</a>, NeurIPS 2026 <a class="tag" href="Early_stopped_GD_45mins_10QA.pdf">slides</a> <a class="tag" href="early_stopping_poster_neurips.pdf">poster</a></li>
+<li><a href="https://arxiv.org/abs/2608.06250">Minimax Optimal Early-Stopped Gradient Descent for Gaussian Mixture Classification</a>, NeurIPS 2026 <a class="tag" href="Early_stopped_GD_45mins_10QA.pdf">talk</a> <a class="tag" href="early_stopping_poster_neurips.pdf">poster</a></li>
 <li><a href="https://arxiv.org/abs/2611.30798">Precise Asymptotics of Non-Convex M-Estimators</a>, preprint, 2026</li>
 </ul>
 </details>
@@ -38,7 +38,7 @@ Limited information, compounded by heterogeneity across samples, makes optimal d
 
 </div>
 <ul class="refs">
-<li><a href="https://proceedings.neurips.cc/paper_files/paper/2025/file/5eaa54503005d9125ad6aa3044e912d8-Paper-Conference.pdf">Non-stationary Bandit Convex Optimization: A Comprehensive Study</a>, NeurIPS 2025 <a class="tag" href="CDT_bandits_talk(20mins).pdf">slides</a> <a class="tag" href="neurips_poster_bandits.pdf">poster</a></li>
+<li><a href="https://proceedings.neurips.cc/paper_files/paper/2025/file/5eaa54503005d9125ad6aa3044e912d8-Paper-Conference.pdf">Non-stationary Bandit Convex Optimization: A Comprehensive Study</a>, NeurIPS 2025 <a class="tag" href="CDT_bandits_talk(20mins).pdf">talk</a> <a class="tag" href="neurips_poster_bandits.pdf">poster</a></li>
 <li><a href="https://arxiv.org/abs/2610.39709">Bayes-Consistent Losses for Adaptive Inference in Classification</a>, preprint, 2026</li>
 </ul>
 </details>
@@ -52,8 +52,8 @@ As machine learning (ML) systems, particularly <span class="kw">generative model
 - <span class="kw">e-values</span>, a nascent alternative to p-values, for monitoring sequentially generated outputs, allowing evidence to accumulate over time while maintaining validity under flexible, data-dependent stopping rules;
 
   - Bayes-Assisted Confidence Sequences for CDFs <a class="tag" href="SAVI_2026_poster.pdf">poster</a>
-  - Tutorials on sequential anytime-valid inference using e-values <a class="tag" href="Ramdas_Wang_ebook_chapter7-2.pdf">slides 1</a> <a class="tag" href="SAVI_tutorial_shirley.pdf">slides 2</a>
-  - Tutorial on tight confidence sequences from universal portfolio <a class="tag" href="Reading_group_talk_on_universal_portfolio.pdf">slides</a>
+  - Tutorials on sequential anytime-valid inference using e-values <a class="tag" href="Ramdas_Wang_ebook_chapter7-2.pdf">talk 1</a> <a class="tag" href="SAVI_tutorial_shirley.pdf">talk 2</a>
+  - Tutorial on tight confidence sequences from universal portfolio <a class="tag" href="Reading_group_talk_on_universal_portfolio.pdf">talk</a>
   {: .refs}
 
 
@@ -75,13 +75,13 @@ Much of my research is guided by a way of thinking rooted in information theory,
 
 <ol class="pubs">
 <li><a class="pub-title" href="https://arxiv.org/abs/2611.30798">Precise Asymptotics of Non-Convex M-Estimators</a><span class="pub-meta"><b>S.X. Liu</b>, T. Adhikari, P. Pandit. Preprint, 2026.</span></li>
-<li><a class="pub-title" href="https://arxiv.org/abs/2608.06250">Minimax Optimal Early-Stopped Gradient Descent for Gaussian Mixture Classification</a><span class="pub-meta">A. Buna, <b>S.X. Liu</b>, P. Rebeschini. NeurIPS 2026. <a class="tag" href="Early_stopped_GD_45mins_10QA.pdf">slides</a> <a class="tag" href="early_stopping_poster_neurips.pdf">poster</a></span></li>
+<li><a class="pub-title" href="https://arxiv.org/abs/2608.06250">Minimax Optimal Early-Stopped Gradient Descent for Gaussian Mixture Classification</a><span class="pub-meta">A. Buna, <b>S.X. Liu</b>, P. Rebeschini. NeurIPS 2026. <a class="tag" href="Early_stopped_GD_45mins_10QA.pdf">talk</a> <a class="tag" href="early_stopping_poster_neurips.pdf">poster</a></span></li>
 <li><a class="pub-title" href="https://arxiv.org/abs/2610.39709">Bayes-Consistent Losses for Adaptive Inference in Classification</a><span class="pub-meta"><b>S.X. Liu</b>*, F. Regol*, A. Valkanas*, P. Rebeschini, M. Coates. Preprint, 2026.</span></li>
 <li><a class="pub-title" href="https://www.nature.com/articles/s41586-025-10042-w">Laser Writing in Glass for Dense, Fast and Efficient Archival Data Storage</a><span class="pub-meta">J. Allison†, P. Anderson†, …, <b>X. Liu</b>†, … <i>Nature</i>, 2026.</span></li>
-<li><a class="pub-title" href="https://proceedings.neurips.cc/paper_files/paper/2025/file/5eaa54503005d9125ad6aa3044e912d8-Paper-Conference.pdf">Non-stationary Bandit Convex Optimization: A Comprehensive Study</a><span class="pub-meta"><b>X. Liu</b>, D. Baudry, J. Zimmert, P. Rebeschini, A. Akhavan. NeurIPS 2025. <a class="tag" href="CDT_bandits_talk(20mins).pdf">slides</a> <a class="tag" href="neurips_poster_bandits.pdf">poster</a></span></li>
-<li><a class="pub-title" href="https://ieeexplore.ieee.org/document/11206438">Many-User Multiple Access with Random User Activity: Achievability Bounds and Efficient Schemes</a><span class="pub-meta"><b>X. Liu</b>, P. Pascual Cobo, R. Venkataramanan. <i>IEEE Transactions on Information Theory</i>, 2025. <a class="tag" href="https://ieeexplore.ieee.org/abstract/document/10619669">conference version</a> <a class="tag" href="RA_isit2024(17mins).pdf">slides</a> <a class="tag" href="ESIT_GMAC_poster_final.pdf">poster</a></span></li>
-<li><a class="pub-title" href="https://arxiv.org/pdf/2402.05625">Coded Many-User Multiple Access via Approximate Message Passing</a><span class="pub-meta"><b>X. Liu</b>, K. Hsieh, R. Venkataramanan. <i>Festschrift in Honor of Andrew Barron</i>, 2025. <a class="tag" href="https://ieeexplore.ieee.org/abstract/document/10619478">conference version</a> <a class="tag" href="CDMA_isit2024(17mins).pdf">slides</a></span></li>
-<li><a class="pub-title" href="https://www.jmlr.org/papers/volume26/24-1789/24-1789.pdf">Inferring Change Points in High-Dimensional Regression via Approximate Message Passing</a><span class="pub-meta">G. Arpino, <b>X. Liu</b>, J. Gontarek, R. Venkataramanan. <i>JMLR</i>, 2025. <a class="tag" href="changepoint_ICML_slides.pdf">slides</a> <a class="tag" href="https://github.com/gabrielarpino/AMP_chgpt_lin_reg">code</a></span></li>
+<li><a class="pub-title" href="https://proceedings.neurips.cc/paper_files/paper/2025/file/5eaa54503005d9125ad6aa3044e912d8-Paper-Conference.pdf">Non-stationary Bandit Convex Optimization: A Comprehensive Study</a><span class="pub-meta"><b>X. Liu</b>, D. Baudry, J. Zimmert, P. Rebeschini, A. Akhavan. NeurIPS 2025. <a class="tag" href="CDT_bandits_talk(20mins).pdf">talk</a> <a class="tag" href="neurips_poster_bandits.pdf">poster</a></span></li>
+<li><a class="pub-title" href="https://ieeexplore.ieee.org/document/11206438">Many-User Multiple Access with Random User Activity: Achievability Bounds and Efficient Schemes</a><span class="pub-meta"><b>X. Liu</b>, P. Pascual Cobo, R. Venkataramanan. <i>IEEE Transactions on Information Theory</i>, 2025. <a class="tag" href="https://ieeexplore.ieee.org/abstract/document/10619669">conference version</a> <a class="tag" href="RA_isit2024(17mins).pdf">talk</a> <a class="tag" href="ESIT_GMAC_poster_final.pdf">poster</a></span></li>
+<li><a class="pub-title" href="https://arxiv.org/pdf/2402.05625">Coded Many-User Multiple Access via Approximate Message Passing</a><span class="pub-meta"><b>X. Liu</b>, K. Hsieh, R. Venkataramanan. <i>Festschrift in Honor of Andrew Barron</i>, 2025. <a class="tag" href="https://ieeexplore.ieee.org/abstract/document/10619478">conference version</a> <a class="tag" href="CDMA_isit2024(17mins).pdf">talk</a></span></li>
+<li><a class="pub-title" href="https://www.jmlr.org/papers/volume26/24-1789/24-1789.pdf">Inferring Change Points in High-Dimensional Regression via Approximate Message Passing</a><span class="pub-meta">G. Arpino, <b>X. Liu</b>, J. Gontarek, R. Venkataramanan. <i>JMLR</i>, 2025. <a class="tag" href="changepoint_ICML_slides.pdf">talk</a> <a class="tag" href="https://github.com/gabrielarpino/AMP_chgpt_lin_reg">code</a></span></li>
 <li><a class="pub-title" href="https://proceedings.mlr.press/v235/arpino24a.html">Inferring Change Points in High-Dimensional Linear Regression via Approximate Message Passing</a><span class="pub-meta">G. Arpino, <b>X. Liu</b>, R. Venkataramanan. ICML 2024. <a class="tag" href="changepoints_poster.pdf">poster</a></span></li>
 <li><a class="pub-title" href="https://ieeexplore.ieee.org/document/10120641">Sketching Sparse Low-Rank Matrices With Near-Optimal Sample- and Time-Complexity Using Message Passing</a><span class="pub-meta"><b>X. Liu</b>, R. Venkataramanan. <i>IEEE Transactions on Information Theory</i>, 2023. <a class="tag" href="https://ieeexplore.ieee.org/document/9834693">conference version</a></span></li>
 </ol>
