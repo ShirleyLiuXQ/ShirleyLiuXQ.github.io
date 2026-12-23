@@ -14,8 +14,9 @@ Below are some of my recent and upcoming talks. I'm happy to speak at seminars a
 <li>
 <span class="talk-title">When to Stop Gradient Descent: Minimax Optimal Early Stopping for Classification</span>
 <ul class="venues">
+<li><span class="upcoming">Upcoming:</span> Statistics Seminar, School of Mathematics, University of Edinburgh, Mar&nbsp;2027</li>
 <li><span class="upcoming">Upcoming:</span> Machine Learning Theory Seminar, University of Cambridge, Feb&nbsp;2027</li>
-<li><span class="upcoming">Upcoming:</span> IMS International Conference on Statistics and Data Science, Croatia, Dec&nbsp;2026</li>
+<li>IMS International Conference on Statistics and Data Science, Croatia, Dec&nbsp;2026</li>
 <li>Computational Statistics and Machine Learning Reading Group, Imperial College London, Dec&nbsp;2026</li>
 <li>Department of Statistics, University of Oxford, Nov&nbsp;2026</li>
 <li>Statistics Seminar, University of Bristol, Oct&nbsp;2026 <a class="tag" href="Early_stopped_GD_45mins_10QA.pdf">slides</a></li>

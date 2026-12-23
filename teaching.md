@@ -4,8 +4,6 @@ title: Teaching
 ---
 # Teaching & Mentoring
 
-<img class="photo-float" src="assets/img/rome.jpg" alt="" width="354" height="442">
-
 Throughout my academic journey, I have been fortunate to have met and learnt from many wonderful teachers, mentors, and peers.  Their empathy, admirable work ethic, and genuine love for their work have profoundly influenced me. 
 
 By observing how they work, I learnt that good scientific practice requires honesty and precision in making claims, persistence in seeking simple and elegant solutions, and patience in understanding difficult problems deeply. Now as a mentor myself, I hope to pass on these values by helping younger researchers develop their own ways of thinking, build confidence, and grow intellectually.

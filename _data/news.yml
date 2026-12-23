@@ -9,14 +9,17 @@
 # The homepage shows the first 6; the rest go under "Earlier news".
 # Entries marked CHECK DATE need a month.
 
+- date: "Mar 2027"
+  text: '<span class="upcoming">Upcoming</span> talk: Statistics Seminar, School of Mathematics, University of Edinburgh'
+
 - date: "Feb 2027"
   text: '<span class="upcoming">Upcoming</span> talk: Machine Learning Theory Seminar, University of Cambridge'
 
 - date: "Dec 2026"
-  text: '<span class="upcoming">Upcoming</span> talk: IMS International Conference on Statistics and Data Science (ICSDS), Croatia'
+  text: "Talk on early stopping for classification @ IMS International Conference on Statistics and Data Science (ICSDS), Croatia"
 
 - date: "Dec 2026"
-  text: '<span class="upcoming">Upcoming</span> [poster](/early_stopping_poster_neurips.pdf): NeurIPS 2026, Paris'
+  text: "[Poster](/early_stopping_poster_neurips.pdf) on early stopping for classification @ NeurIPS 2026, Paris"
 
 - date: "Dec 2026"
   text: "Talk on early stopping for classification @ Computational Statistics and Machine Learning Reading Group, Imperial College London"
