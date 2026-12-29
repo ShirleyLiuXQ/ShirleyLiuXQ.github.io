@@ -14,7 +14,7 @@ With these questions and challenges in mind,  my recent and ongoing work draws o
 <summary><span class="box-title">Understanding learning and generalisation</span></summary>
 <div class="box-body" markdown="1">
 
-A central goal of learning theory is to understand how model structure, learning objectives, and training procedures jointly determine the learned solution and its generalisation properties. 
+A central goal of statistical learning theory is to understand how model structure, learning objectives, and training procedures jointly determine the learned solution and its generalisation properties. 
 
 Studying canonical models such as linear classifiers and two-layer neural networks allows us to characterise these relationships precisely and uncover the mechanisms underlying phenomena such as <span class="kw">early stopping</span>, <span class="kw">benign overfitting</span>, and <span class="kw">feature learning</span>. These insights help explain empirical observations and inform the design of more effective learning methods. Some of my recent works contribute to this direction:
 
@@ -34,7 +34,7 @@ Sequential decision-making arises when actions must be chosen one at a time, oft
 - a doctor observes the outcome of a prescribed treatment but not what alternative treatments would have achieved;
 - a language model cascade routes a query through increasingly costly models, deciding at each stage whether to answer or defer, without knowing in advance whether a cheaper model would suffice.
 
-Limited information, compounded by heterogeneity across samples, makes optimal decision-making challenging. My work addresses these difficulties by developing principled methods with <span class="kw">provable performance guarantees</span>:
+Limited information, compounded by heterogeneity across samples, makes optimal decision-making challenging. My work addresses these difficulties by developing  methods with  <span class="kw">rigorous performance guarantees</span>:
 
 </div>
 <ul class="refs">

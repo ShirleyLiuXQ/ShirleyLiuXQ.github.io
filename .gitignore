@@ -7,3 +7,4 @@ vendor
 # Other files
 .DS_Store
 Gemfile.lock
+.vscode/
