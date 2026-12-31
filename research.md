@@ -4,7 +4,7 @@ title: Research
 ---
 # Research
 
-Empirical advances in machine learning continue to outpace our theoretical understanding, leaving open fundamental questions about when, why, and how modern machine learning systems work. My research aims to develop <span class="kw">statistical and information-theoretic foundations</span> that help answer these questions and guide the design of more efficient and reliable systems for <span class="kw">learning and inference</span>.
+Empirical advances in machine learning and AI systems continue to outpace our mathematical  understanding of them, leaving open fundamental questions about when and how such systems work. My research aims to develop <span class="kw">statistical and information-theoretic foundations</span> that help answer some of these questions and guide the design of more efficient and reliable systems.
 
 An important consideration in pursuing this goal is that <span class="kw">data  is often  heterogeneous</span> in practice. They vary across time, latent groups, and problem instances, challenging the stationarity and homogeneity assumptions underlying much of classical learning theory.
 

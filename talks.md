@@ -4,9 +4,7 @@ title: Talks
 ---
 # Talks
 
-I believe talks are an important way to communicate theoretical research. As AI makes technical material increasingly easy to produce and access, I think the  <span class="hl">human side of research</span> becomes even more valuable: sharing not just what we have discovered, but how we approach problems, the intuition behind mathematical results, and the reasoning that leads to them. To me, research is more about the  journey of understanding  than it is about the final results.
-
-I therefore strive to make my talks as clear, visual, and accessible as possible, and to connect technical ideas to broader questions. My hope is that everyone in the audience, regardless of their familiarity with the topic, leaves with some new insight or perspective, however small.
+ As AI makes technical material increasingly easy to produce and access, I think the   <span class="hl">human side of research</span>, including seminars and reading groups,  has become even more valuable. Sharing  the intuition and reasoning behind mathematical results is a lot more useful than stating just the results themselves.     I therefore try to make my talks clear, visual and accessible as much as possible, and to connect technical ideas to broader questions. My goal is for everyone in the audience, however familiar they are with the topic  I present, to leave with at least one new insight or perspective.
 
 Below are some of my recent and upcoming talks. I'm happy to speak at seminars and reading groups, so <span class="hl">please reach out to me if you'd like me to talk about any of my works</span>.
 
