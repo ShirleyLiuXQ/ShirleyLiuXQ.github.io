@@ -8,7 +8,7 @@ Empirical advances in machine learning and AI systems continue to outpace our ma
 
 An important consideration in pursuing this goal is that <span class="kw">data  is often  heterogeneous</span> in practice. They vary across time, latent groups, and problem instances, challenging the stationarity and homogeneity assumptions underlying much of classical learning theory.
 
-With these questions and challenges in mind,  my recent and ongoing work draws on ideas from statistics, optimisation, and information theory to explore three interconnected research directions:
+With these questions and challenges in mind, my recent and ongoing work explores three interconnected research directions. It  is  rooted in statistics and draws on tools from  information theory and optimisation.
 
 <details class="box">
 <summary><span class="box-title">Understanding learning and generalisation</span></summary>
